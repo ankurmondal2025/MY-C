@@ -2,14 +2,14 @@
 
 void printNumber(int n)
 {
-    if(n < 1)
+    if(n > 5)
     {
         return;
     }
 
     printf("%d\n", n);
 
-    printNumber(n - 1);
+    printNumber(n + 1);
 }
 
 int main()
